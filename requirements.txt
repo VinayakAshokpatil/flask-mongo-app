@@ -1,0 +1,4 @@
+Flask
+pymongo
+dnspython   # required for mongodb+srv URIs (Atlas)
+python-dotenv
